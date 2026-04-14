@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Поворот: геометричний quiz</title>
+  <meta
+    name="description"
+    content="Преміальний геометричний quiz про поворот: 5 задач, 2 режими, SVG-рисунки, перевірка відповідей і розв'язки."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Oxanium:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="app" class="app-shell">
+    <section class="scene scene--start is-visible" data-scene="start">
+      <div class="hero-copy glass-panel" id="start-copy"></div>
+      <div class="hero-visual glass-panel" id="hero-visual"></div>
+    </section>
+
+    <section class="scene scene--quiz" data-scene="quiz" hidden>
+      <header class="quiz-topbar glass-panel">
+        <div class="progress-copy">
+          <span class="progress-label" id="question-counter">Задача 1 з 5</span>
+          <div class="progress-track" aria-hidden="true">
+            <div class="progress-bar" id="progress-bar"></div>
+          </div>
+        </div>
+
+        <div class="scoreboard">
+          <div class="score-chip">
+            <span class="chip-label">Бали</span>
+            <strong id="score-value">0</strong>
+          </div>
+          <div class="score-chip score-chip--mode">
+            <span class="chip-label">Режим</span>
+            <strong id="mode-value">Не обрано</strong>
+          </div>
+        </div>
+      </header>
+
+      <article class="question-card glass-panel" id="question-card"></article>
+    </section>
+
+    <section class="scene scene--result" data-scene="result" hidden>
+      <div class="result-card glass-panel" id="result-card"></div>
+    </section>
+  </main>
+
+  <script src="logic.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
